@@ -1,0 +1,7 @@
+# Local build outputs
+*.exe
+*.pdb
+cyberoutlect.ico
+.vs/
+bin/
+obj/
